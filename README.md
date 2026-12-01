@@ -1,51 +1,31 @@
-# 👋 Welcome to Serhat's DevOps / MLOps Playground
+# Hi, I'm Serhat
 
-Hi, I'm Serhat—a backend developer turned MLOps enthusiast working across cloud infrastructure, automation, and real-world AI pipelines. I love building reproducible, scalable, and testable ML systems. This GitHub space showcases demos, experiments, and utilities designed to solve everyday DevOps/MLOps problems.
+Senior Software Engineer & Consultant based in Hamburg, Germany, with ~15 years of experience building backend and data-intensive systems.
 
----
+My core focus is **Java, Spring Boot, microservices, Kafka, and CDC (Debezium)** on **AWS and Azure**, along with CI/CD (**GitLab CI, GitHub Actions**), **Terraform**, and observability (**Datadog, Prometheus, Grafana**).
 
-## 🔧 Featured Projects
-
-### [🧪 Kubernetes Connection Issue Demo](https://github.com/skayikci/k8s-connection-issue-demo)
-
-#### Created At: 26.03.2025
-
-This demo simulates real-world `kubectl` connection problems:
-
-- ❌ API server unreachable
-- ⚠️ Missing kubeconfig
-- 🔒 Firewall blocking ports (via iptables)
-
-Ideal for:
-- Testing error handling in scripts
-- Teaching Kubernetes basics
-- Reproducing tricky debugging scenarios
-
-👉 Check out the [repository](https://github.com/skayikci/k8s-connection-issue-demo) to run it locally.
+- Spoke at **LLMday Hamburg 2026** on real-time AI context with CDC and Kafka
+- Patent holder
 
 ---
 
-## 🚀 More Coming Soon
+## Featured Projects
 
-- GitLab CI/CD model deployment pipelines  
-- Docker & GPU workload monitors (Netdata & Prometheus)
-- MLOps project scaffolds with testing and automation built-in  
-- And more hands-on guides!
-
----
-
-## 💼 Freelancing & Consulting
-
-🔹 Available for consulting on:
-- Kubernetes
-- MLOps
-- CI/CD (GitLab, GitHub Actions)
-- Spring Boot cloud deployments
-
-📫 Reach out via [LinkedIn](https://linkedin.com/in/serhatkayikci) or check out [my Fiverr profile](https://www.fiverr.com/s/qDwaZBy).
+- **[kafka-real-world-demos](https://github.com/skayikci/kafka-real-world-demos)** — Self-contained Kafka demos covering production patterns and the failure modes most tutorials skip.
+- **[aetheria-discover](https://github.com/skayikci/aetheria-discover)** — Multi-tenant knowledge discovery platform for ingesting unstructured documents (PDF, Markdown, Word) and querying them with grounded RAG.
+- **[k8s-connection-issue-demo](https://github.com/skayikci/k8s-connection-issue-demo)** — Reproduces common `kubectl` connection failures (unreachable API server, missing kubeconfig, `iptables` firewall blocks) for debugging and error-handling tests.
 
 ---
 
-## 📎 License
+## Currently Working On
 
-Most projects here are under the MIT License — feel free to fork, remix, and build on them (with attribution).
+- A hands-on technical series comparing **Java (Spring AI)** and **Python** for building, profiling, and observing the same LLM application side by side.
+
+---
+
+## Consulting & Contact
+
+Available for remote freelance consulting (EU) on Java / Spring Boot, Kafka & Debezium CDC, cloud infrastructure, and CI/CD.
+
+- Website: [serhat.tech](https://serhat.tech)
+- LinkedIn: [linkedin.com/in/serhatkayikci](https://linkedin.com/in/serhatkayikci)
