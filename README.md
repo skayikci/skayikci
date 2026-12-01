@@ -12,7 +12,6 @@ My core focus is **Java, Spring Boot, microservices, Kafka, and CDC (Debezium)**
 ## Featured Projects
 
 - **[kafka-real-world-demos](https://github.com/skayikci/kafka-real-world-demos)** — Self-contained Kafka demos covering production patterns and the failure modes most tutorials skip.
-- **[aetheria-discover](https://github.com/skayikci/aetheria-discover)** — Multi-tenant knowledge discovery platform for ingesting unstructured documents (PDF, Markdown, Word) and querying them with grounded RAG.
 - **[k8s-connection-issue-demo](https://github.com/skayikci/k8s-connection-issue-demo)** — Reproduces common `kubectl` connection failures (unreachable API server, missing kubeconfig, `iptables` firewall blocks) for debugging and error-handling tests.
 
 ---
